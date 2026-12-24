@@ -4,7 +4,7 @@ Yurt runs real Linux userland (a shell, CPython, Jupyter, compilers) inside
 WebAssembly sandboxes: in a browser tab, on the desktop, or as an isolated
 workspace for AI agents.
 
-**Try it:** [Yurt Playground](https://yurt-playground.pages.dev) boots a BusyBox
+**Try it:** [Yurt Playground](https://play.yurtos.com) boots a BusyBox
 terminal, CPython and Jupyter entirely in your browser.
 
 ## Public repositories
